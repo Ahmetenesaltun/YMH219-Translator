@@ -1,0 +1,25 @@
+# Visual Studio / .NET derleme çıktıları ve kullanıcıya özel dosyalar
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+*.user
+*.suo
+*.rsuser
+*.cache
+*.tmp
+TestResults/
+packages/
+.idea/
+.vscode/
+Thumbs.db
+
+# API anahtarı gerektiren bir servise geçilirse anahtar yerel dosyada tutulur, depoya yüklenmez
+ayarlar.local.json
+*.key
+
+# Dışa aktarılan çeviri geçmişi dosyaları
+ceviri-gecmisi*.txt
+ceviri-gecmisi*.csv
+ceviri-gecmisi*.json

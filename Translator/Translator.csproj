@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- windows10.0.19041.0: sesli okuma için Windows.Media.SpeechSynthesis (WinRT) API'lerini kullanabilmek için -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Translator</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    Ek NuGet paketi gerekmez:
+    HttpClient (System.Net.Http) ve System.Text.Json .NET'in içinde gelir.
+  -->
+
+</Project>
