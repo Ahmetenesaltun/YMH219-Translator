@@ -104,6 +104,12 @@ namespace Translator
                 e.SuppressKeyPress = true;   // metne satır sonu eklenmesin
                 btnCevir.PerformClick();
             }
+            else if (e.Control && e.KeyCode == Keys.D)
+            {
+                e.SuppressKeyPress = true;   // Ctrl+D: kaynak ve hedef dili yer değiştir
+                if (btnDegistir.Enabled)
+                    btnDegistir.PerformClick();
+            }
             else if (e.Control && e.KeyCode == Keys.A)
             {
                 e.SuppressKeyPress = true;   // çok satırlı TextBox'ta Ctrl+A varsayılan olarak çalışmaz

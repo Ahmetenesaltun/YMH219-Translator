@@ -74,7 +74,7 @@ namespace Translator
             btnDegistir.Size = new Size(46, 30);
             btnDegistir.TabIndex = 1;
             btnDegistir.Text = "⇄";
-            ipucu.SetToolTip(btnDegistir, "Kaynak ve hedef dili yer değiştir");
+            ipucu.SetToolTip(btnDegistir, "Kaynak ve hedef dili yer değiştir (Ctrl+D)");
             btnDegistir.UseVisualStyleBackColor = true;
             btnDegistir.Click += btnDegistir_Click;
             //

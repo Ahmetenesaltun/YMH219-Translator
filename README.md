@@ -40,7 +40,7 @@ Uygulama **internet bağlantısı gerektirir**.
 
 ## Uygulamanın temel özellikleri
 
-- **Kaynak ve hedef dil seçimi** — 15 dillik hazır liste (`ComboBox`); **⇄** butonu dilleri ve metinleri yer değiştirir
+- **Kaynak ve hedef dil seçimi** — 15 dillik hazır liste (`ComboBox`); **⇄** butonu dilleri ve metinleri yer değiştirir (kısayol: **Ctrl+D**)
 - **Asenkron çeviri** — `await servis.CevirAsync(...)`; istek sürerken durum çubuğunda ilerleme göstergesi döner, form donmaz ve **İptal** butonu çalışır
 - **Kullanıcı geri bildirimi** — durum çubuğu mesajları, metin boyutu sayacı (`73 / 500 bayt`), servisin eşleşme oranı, işlem sürerken Çevir butonunun pasifleşmesi (çift istek engellenir)
 - **Hata yönetimi** (uygulama hiçbir durumda kapanmaz):
