@@ -52,7 +52,7 @@ Uygulama **internet bağlantısı gerektirir**.
 - **İsteğe bağlı geliştirmeler (hepsi yapıldı):**
   - **Çeviri geçmişi** listelenir; çift tıklanan kayıt yeniden yüklenir
   - Geçmiş `%APPDATA%\YMH219-Translator\gecmis.json` dosyasında saklanır (uygulama kapanıp açılınca kaybolmaz) ve **.txt / .csv / .json olarak dosyaya kaydedilebilir**
-  - **Hazır dil listesi** (menü) ile kolay seçim
+  - **Hazır dil listesi** (menü) ile kolay seçim; son seçilen diller `dil-tercihi.json` dosyasında saklanır ve uygulama bir sonraki açılışta aynı dillerle başlar
   - Çevrilen metni **sesli okutma** (hedef dile uygun yüklü Windows sesiyle, ör. Türkçe için *Microsoft Tolga*)
   - Çeviriyi panoya kopyalama
 
@@ -66,6 +66,7 @@ Uygulama **internet bağlantısı gerektirir**.
 | `Ceviri/CeviriSonucu` | Bir çeviri: metin, çeviri, diller, eşleşme oranı, tarih |
 | `Ceviri/Dil` | Dil kodu ve adı; hazır dil listesi |
 | `Ceviri/CeviriGecmisi` | Geçmiş listesi; JSON kaydet/yükle, .txt/.csv/.json dışa aktarma |
+| `Ceviri/DilTercihi` | Son seçilen kaynak/hedef dili JSON olarak saklar ve geri yükler |
 | `Ceviri/SesliOkuyucu` | Çevrilen metni Windows konuşma sentezi ile okur |
 | `AnaForm` | Arayüz; ağ, JSON ve dosya işlerini yukarıdaki sınıflara devreder |
 

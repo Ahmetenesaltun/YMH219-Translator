@@ -21,8 +21,10 @@ namespace Translator
             object[] diller = Dil.Desteklenenler.Cast<object>().ToArray();
             cmbKaynak.Items.AddRange(diller);
             cmbHedef.Items.AddRange(diller);
-            cmbKaynak.SelectedItem = Dil.KodaGore("en");
-            cmbHedef.SelectedItem = Dil.KodaGore("tr");
+            // Son kullanılan diller hatırlanır (ilk açılışta İngilizce → Türkçe)
+            DilTercihi tercih = DilTercihi.Yukle();
+            cmbKaynak.SelectedItem = Dil.KodaGore(tercih.KaynakDilKodu) ?? Dil.KodaGore("en");
+            cmbHedef.SelectedItem = Dil.KodaGore(tercih.HedefDilKodu) ?? Dil.KodaGore("tr");
 
             lblServis.Text = $"Servis: {servis.Ad} (anahtarsız)";
             txtKaynak.KeyDown += txtKaynak_KeyDown;
@@ -341,6 +343,8 @@ namespace Translator
         private void AnaForm_FormClosing(object? sender, FormClosingEventArgs e)
         {
             iptalKaynagi?.Cancel();
+            if (cmbKaynak.SelectedItem is Dil kaynak && cmbHedef.SelectedItem is Dil hedef)
+                new DilTercihi { KaynakDilKodu = kaynak.Kod, HedefDilKodu = hedef.Kod }.Kaydet();
             okuyucu.Dispose();
             (servis as IDisposable)?.Dispose();
         }
